@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="182.6985"
+            width="187.34849999999997"
             height="8"
             fill="#3572A5"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="182.6985"
+            x="187.34849999999997"
             y="0"
-            width="150.1485"
+            width="144.47549999999998"
             height="8"
             fill="#3178c6"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="332.847"
+            x="331.82399999999996"
             y="0"
-            width="68.7735"
+            width="70.4475"
             height="8"
             fill="#cb171e"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="401.6205"
+            x="402.27149999999995"
             y="0"
-            width="34.131"
+            width="33.294000000000004"
             height="8"
             fill="#663399"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="435.75149999999996"
+            x="435.56549999999993"
             y="0"
-            width="27.2025"
+            width="27.9"
             height="8"
             fill="#858585"
           />
@@ -194,7 +194,7 @@
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript - 57 mins
+        TypeScript - 54 mins
       </text>
     </g>
   
@@ -208,7 +208,7 @@
     <g transform="translate(230, 50)">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS - 13 mins
+        CSS - 12 mins
       </text>
     </g>
   
